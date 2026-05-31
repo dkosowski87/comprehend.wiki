@@ -20,4 +20,4 @@
 
 ### Cyclic roll before window partitioning — tokens wrap at edges, then partition into regular windows
 
-![Cyclic roll before window partitioning — tokens wrap at edges, then partition into regular windows](assets/concept-cyclic-shift-5a.png)
+![Cyclic roll before window partitioning — tokens wrap at edges, then partition into regular windows](assets/concept-cyclic-shift-visual.png)
