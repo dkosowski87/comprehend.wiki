@@ -1,3 +1,4 @@
 Welcome to the comprehend wiki!
 - [DeiT: Training data-efficient image transformers & distillation through attention](arxiv-2012-12877) — `vision`, `transformers`, `distillation` — 2026-05-31
 - [Swin Transformer: Hierarchical Vision Transformer using Shifted Windows](arxiv-2103-14030) — `vision`, `transformers` — 2026-05-31
+- [π_0: A Vision-Language-Action Flow Model for General Robot Control](arxiv-2410-24164) — `vision`, `robotics` — 2026-06-01
