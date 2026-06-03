@@ -1,32 +1,32 @@
 # Cross-scale feature fusion
 
-**Related papers:** [Segment Anything](arxiv-2304-02643)  
-**Tags:** `vision`, `instance-segmentation`  
+**Related papers:** [DETRs Beat YOLOs on Real-time Object Detection](arxiv-2304-08069)  
+**Tags:** `vision`, `object-detection`, `transformers`  
 
 ## What it is
 
-- **Cross-scale feature fusion** (CCFF) combines representations from different spatial resolutions of a vision backbone so a downstream head sees both coarse semantics and fine spatial detail.
-- Backbones naturally form a pyramid: shallow stages preserve edges and texture at high resolution; deep stages encode object- and scene-level context at low resolution.
-- Fusion modules (FPN-style necks, PANet paths, attention blenders, or cascaded stages) align scales and merge them into a shared multi-level feature representation for detection, segmentation, or dense prediction.
+- **Cross-scale feature fusion** (CCFF) merges backbone features from several spatial scales—typically shallow maps for detail and a deep map for semantics—into a unified multi-scale representation for a detection encoder or head.
+- In efficient hybrid encoders, CCFF is often **CNN-based**: convolutional fusion blocks align channels and combine adjacent scales instead of running transformer self-attention over a long concatenated multi-scale sequence.
+- CCFF is commonly paired with a separate **intra-scale** interaction step (e.g. self-attention on only the deepest scale) so global context and cross-scale mixing are decoupled for lower latency.
 
 ## How it works
 
-- A typical **top-down** path upsamples a coarse map and adds or concatenates it with the same-scale backbone feature, as in [**m1**](#m1), propagating global context downward.
-- **Bottom-up** or lateral links pass high-resolution detail upward so fused features at each level stay sharp enough for mask boundaries and small objects.
-- Learned fusion (1×1 convolutions, deformable alignment, or cross-attention) compensates for scale mismatch and channel statistics between levels instead of relying on naive resizing alone.
-- The fused pyramid lets instance and semantic heads attach predictors at several resolutions, improving objects that span a wide range of sizes in one image.
+- Shallow-to-deep backbone stages (e.g. S3, S4, S5) supply features at different resolutions; the deepest map may first be refined by intra-scale interaction to produce an enhanced coarse feature **F5**.
+- CCFF then fuses the multi-scale set—see [**m1**](#m1)—using a **top-down / PANet-style** path: upsample the coarser fused map, align channels with 1×1 convolutions, pass through stacked conv fusion blocks (often Rep-style blocks), and merge with the lateral feature by element-wise addition.
+- Processing **adjacent scales stepwise** propagates semantic context downward while preserving fine-grained structure from high-resolution stages, without attending over every pixel at every scale simultaneously.
+- The fused output **O** feeds downstream modules (e.g. query selection and a transformer decoder) as a compact multi-scale feature sequence for object detection.
 
 ## Math
 
 <a id="m1"></a>
 
-**m1** top-down lateral fusion (FPN-style):
+**m1** CCFF output from multi-scale encoder features:
 
-$$P_\ell = \mathrm{Conv}_{1\times1}\!\left(\mathrm{Up}(P_{\ell+1}) + C_\ell\right)$$
+$$O = \mathrm{CCFF}(\{S_3, S_4, F_5\}), \quad F_5 = \mathrm{Reshape}(\mathrm{AIFI}(\mathrm{Flatten}(S_5)))$$
 
 
 ## Visualisation
 
-### Multi-scale backbone features merged by a top-down fusion path into a shared pyramid
+### AIFI refines the deepest scale (S5); CCFF fuses S3, S4, and F5 with CNN blocks into output O
 
-![Multi-scale backbone features merged by a top-down fusion path into a shared pyramid](assets/concept-ccff-visual.png)
+![AIFI refines the deepest scale (S5); CCFF fuses S3, S4, and F5 with CNN blocks into output O](assets/concept-ccff-visual.png)
