@@ -4,3 +4,4 @@ Welcome to the comprehend wiki!
 - [π_0: A Vision-Language-Action Flow Model for General Robot Control](arxiv-2410-24164) — `vision`, `robotics` — 2026-06-01
 - [Segment Anything](arxiv-2304-02643) — `vision`, `instance-segmentation` — 2026-06-02
 - [DETRs Beat YOLOs on Real-time Object Detection](arxiv-2304-08069) — `vision`, `object-detection`, `transformers` — 2026-06-03
+- [FoundationPose: Unified 6D Pose Estimation and Tracking of Novel Objects](arxiv-2312-08344) — `vision`, `6dof-pose-estimation` — 2026-06-04
