@@ -6,3 +6,4 @@ Welcome to the comprehend wiki!
 - [DETRs Beat YOLOs on Real-time Object Detection](arxiv-2304-08069) — `vision`, `object-detection`, `transformers` — 2026-06-03
 - [FoundationPose: Unified 6D Pose Estimation and Tracking of Novel Objects](arxiv-2312-08344) — `vision`, `6dof-pose-estimation` — 2026-06-04
 - [NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis](arxiv-2003-08934) — `vision`, `neural-rendering` — 2026-06-05
+- [Masked Autoencoders Are Scalable Vision Learners](arxiv-2111-06377) — `masked-image-modeling`, `auto-encoders`, `self-supervised-learning`, `transformers`, `representation-learning` — 2026-06-06
