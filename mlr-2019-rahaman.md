@@ -76,7 +76,7 @@ Where:
 - $\tau$ — target function defined on the data manifold
 - $\gamma$ — embedding map from latent coordinates to input space
 - $z$ — latent coordinate sampled uniformly from the latent domain
-- $\lambda$ — target function expressed in latent coordinates, equal to \tau \circ \gamma
+- $\lambda$ — target function expressed in latent coordinates, equal to $\tau \circ \gamma$
 
 <a id="4e"></a>
 
