@@ -14,7 +14,7 @@
 - Analyze **ReLU networks** as **continuous piecewise-linear functions** partitioned into activation regions; this gives an explicit Fourier-domain form whose high-frequency magnitude decays with frequency and is controlled by parameter and Lipschitz norms ([**4a**](#4a), [**4b**](#4b)).
 - Use synthetic sinusoid regression and MNIST noise experiments to show the empirical signature of **spectral bias**: lower-frequency components are fitted earlier, while higher-frequency components require later training and more finely coordinated parameters ([**4c**](#4c)).
 - Measure high-dimensional spectra using **Gaussian RBF kernel eigenfunctions**, where increasing eigen-index acts as a frequency proxy; Figure 6 [(5a)](#5a) explains this proxy for the MNIST experiments.
-- Study targets defined on embedded manifolds by comparing input-space frequencies with latent-space frequencies; the kernel connecting \tilde f(k) to \widehat{f \circ \gamma}(l) explains why more complex manifold embeddings can make high latent frequencies accessible through lower input-space frequencies ([**4d**](#4d), [**4e**](#4e)).
+- Study targets defined on embedded manifolds by comparing input-space frequencies with latent-space frequencies; the kernel connecting $\tilde f(k) to \widehat{f \circ \gamma}(l)$ explains why more complex manifold embeddings can make high latent frequencies accessible through lower input-space frequencies ([**4d**](#4d), [**4e**](#4e)).
 
 ## 3. Key concepts
 
