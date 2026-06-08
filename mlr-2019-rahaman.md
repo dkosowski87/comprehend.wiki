@@ -36,7 +36,7 @@ Where:
 - $\theta$ — parameters of the ReLU network
 - $\epsilon$ — index over activation patterns and their linear regions
 - $P_\epsilon$ — polytope where one activation pattern is fixed
-- $\mathbf{1}_{P_\epsilon}$ — indicator function for region $P_\epsilon$
+- $1_{P_\epsilon}$ — indicator function for region $P_\epsilon$
 - $W_\epsilon, b_\epsilon$ — effective affine map used by the network on region $P_\epsilon$
 
 <a id="4b"></a>
