@@ -22,7 +22,7 @@
 - The paper's **Fourier analysis** links this behavior to the ReLU network's continuous piecewise-linear structure: activation regions form polytopes, and their Fourier transforms impose frequency decay whose numerator is controlled by norms of the network parameters.
 - Parameter-space robustness is frequency dependent: after training, perturbing the weights damages high-frequency components more than low-frequency components, suggesting that high-frequency fits occupy narrower parameter-volume regions.
 - For real data, direct **Fourier analysis** is infeasible, so the paper projects network outputs onto **Gaussian RBF kernel eigenfunctions**; Figure 6 [(5a)](#5a) shows why the eigenfunction index can be treated as a generalized frequency.
-- Manifold geometry can attenuate **spectral bias**: if the embedding \gamma has high-frequency coordinate functions, then a target that is high frequency in latent coordinates can correspond to a lower-frequency function in the ambient input space.
+- Manifold geometry can attenuate **spectral bias**: if the embedding $\gamma$ has high-frequency coordinate functions, then a target that is high frequency in latent coordinates can correspond to a lower-frequency function in the ambient input space.
 
 ## 4. Math
 
