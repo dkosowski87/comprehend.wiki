@@ -11,3 +11,4 @@ Welcome to the comprehend wiki!
 - [RF-DETR: Neural Architecture Search for Real-Time Detection Transformers](arxiv-2511-09554) — `object-detection`, `instance-segmentation`, `neural-architecture-search`, `transformers` — 2026-06-09
 - [Differentiable Volumetric Rendering: Learning Implicit 3D Representations without 3D Supervision](differentiable-volumetric-rendering-cvpr-2020) — `3d-reconstruction`, `implicit-representations`, `neural-rendering`, `multi-view-stereo`, `depth-estimation` — 2026-06-10
 - [Deep Marching Cubes: Learning Explicit Surface Representations](deep-marching-cubes-cvpr-2018) — `3d-reconstruction`, `data-representation`, `optimization` — 2026-06-11
+- [Occupancy Networks: Learning 3D Reconstruction in Function Space](occupancy-networks-cvpr-2019) — `3d-reconstruction`, `implicit-representations`, `data-representation` — 2026-06-12
