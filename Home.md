@@ -13,3 +13,4 @@ Welcome to the comprehend wiki!
 - [Deep Marching Cubes: Learning Explicit Surface Representations](deep-marching-cubes-cvpr-2018) — `3d-reconstruction`, `data-representation`, `optimization` — 2026-06-11
 - [Occupancy Networks: Learning 3D Reconstruction in Function Space](occupancy-networks-cvpr-2019) — `3d-reconstruction`, `implicit-representations`, `data-representation` — 2026-06-12
 - [Fast Inference from Transformers via Speculative Decoding](arxiv-2211-17192) — `speculative-decoding`, `transformers`, `language` — 2026-06-13
+- [Learning Transferable Visual Models From Natural Language Supervision](arxiv-2103-00020) — `vlm`, `contrastive-learning`, `zero-shot`, `representation-learning`, `open-vocabulary` — 2026-06-14
