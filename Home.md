@@ -14,3 +14,4 @@ Welcome to the comprehend wiki!
 - [Occupancy Networks: Learning 3D Reconstruction in Function Space](occupancy-networks-cvpr-2019) — `3d-reconstruction`, `implicit-representations`, `data-representation` — 2026-06-12
 - [Fast Inference from Transformers via Speculative Decoding](arxiv-2211-17192) — `speculative-decoding`, `transformers`, `language` — 2026-06-13
 - [Learning Transferable Visual Models From Natural Language Supervision](arxiv-2103-00020) — `vlm`, `contrastive-learning`, `zero-shot`, `representation-learning`, `open-vocabulary` — 2026-06-14
+- [YOLO26: Key Architectural Enhancements and Performance Benchmarking for Real-Time Object Detection](arxiv-2509-25164) — `object-detection`, `instance-segmentation`, `keypoint-detection`, `optimization`, `robotics` — 2026-06-15
