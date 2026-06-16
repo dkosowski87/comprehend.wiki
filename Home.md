@@ -15,3 +15,4 @@ Welcome to the comprehend wiki!
 - [Fast Inference from Transformers via Speculative Decoding](arxiv-2211-17192) — `speculative-decoding`, `transformers`, `language` — 2026-06-13
 - [Learning Transferable Visual Models From Natural Language Supervision](arxiv-2103-00020) — `vlm`, `contrastive-learning`, `zero-shot`, `representation-learning`, `open-vocabulary` — 2026-06-14
 - [YOLO26: Key Architectural Enhancements and Performance Benchmarking for Real-Time Object Detection](arxiv-2509-25164) — `object-detection`, `instance-segmentation`, `keypoint-detection`, `optimization`, `robotics` — 2026-06-15
+- [Occupancy Flow: 4D Reconstruction by Learning Particle Dynamics](occupancy-flow-iccv-2019) — `4d-reconstruction`, `implicit-representations`, `flow-maps`, `motion-estimation`, `temporal-coherence` — 2026-06-16
