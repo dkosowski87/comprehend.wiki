@@ -17,3 +17,4 @@ Welcome to the comprehend wiki!
 - [YOLO26: Key Architectural Enhancements and Performance Benchmarking for Real-Time Object Detection](arxiv-2509-25164) — `object-detection`, `instance-segmentation`, `keypoint-detection`, `optimization`, `robotics` — 2026-06-15
 - [Occupancy Flow: 4D Reconstruction by Learning Particle Dynamics](occupancy-flow-iccv-2019) — `4d-reconstruction`, `implicit-representations`, `flow-maps`, `motion-estimation`, `temporal-coherence` — 2026-06-16
 - [SketchVLM: Vision language models can annotate images to explain thoughts and guide users](arxiv-2604-22875) — `vlm`, `visual-question-answering`, `grounding` — 2026-06-17
+- [RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control](rt-2) — `robotics`, `vlm`, `transformers`, `language`, `grounding` — 2026-06-18
