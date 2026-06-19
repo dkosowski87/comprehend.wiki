@@ -18,3 +18,4 @@ Welcome to the comprehend wiki!
 - [Occupancy Flow: 4D Reconstruction by Learning Particle Dynamics](occupancy-flow-iccv-2019) — `4d-reconstruction`, `implicit-representations`, `flow-maps`, `motion-estimation`, `temporal-coherence` — 2026-06-16
 - [SketchVLM: Vision language models can annotate images to explain thoughts and guide users](arxiv-2604-22875) — `vlm`, `visual-question-answering`, `grounding` — 2026-06-17
 - [RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control](rt-2) — `robotics`, `vlm`, `transformers`, `language`, `grounding` — 2026-06-18
+- [LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels](arxiv-2603-19312) — `jepa`, `world-simulation`, `representation-learning`, `self-supervised-learning`, `robotics` — 2026-06-19
