@@ -19,3 +19,4 @@
 - [RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control](rt-2) — `robotics`, `vlm`, `transformers`, `language`, `grounding` — 2026-06-18
 - [LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels](arxiv-2603-19312) — `jepa`, `world-simulation`, `representation-learning`, `self-supervised-learning`, `robotics` — 2026-06-19
 - [FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning](arxiv-2307-08691) — `transformers`, `optimization` — 2026-06-22
+- [FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision](arxiv-2407-08608) — `transformers`, `optimization`, `language` — 2026-06-23
