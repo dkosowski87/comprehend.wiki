@@ -20,3 +20,4 @@
 - [LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels](arxiv-2603-19312) — `jepa`, `world-simulation`, `representation-learning`, `self-supervised-learning`, `robotics` — 2026-06-19
 - [FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning](arxiv-2307-08691) — `transformers`, `optimization` — 2026-06-22
 - [FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision](arxiv-2407-08608) — `transformers`, `optimization`, `language` — 2026-06-23
+- [Emerging Properties in Self-Supervised Vision Transformers](arxiv-2104-14294) — `self-supervised-learning`, `transformers`, `representation-learning`, `distillation` — 2026-06-24
