@@ -23,3 +23,4 @@
 - [Emerging Properties in Self-Supervised Vision Transformers](arxiv-2104-14294) — `self-supervised-learning`, `transformers`, `representation-learning`, `distillation` — 2026-06-24
 - [Perception Encoder: The best visual embeddings are not at the output of the network](arxiv-2504-13181) — `contrastive-learning`, `representation-learning`, `vlm`, `distillation`, `object-detection` — 2026-06-25
 - [Neural Ordinary Differential Equations](neurips-2018-neural-ordinary-differential-equations) — `optimization`, `normalizing-flows`, `auto-encoders`, `representation-learning` — 2026-06-26
+- [SAM 2: Segment Anything in Images and Videos](arxiv-2408-00714) — `instance-segmentation`, `object-tracking`, `visual-tracking`, `transformers`, `temporal-coherence` — 2026-06-30
