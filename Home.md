@@ -25,4 +25,3 @@
 - [Neural Ordinary Differential Equations](neurips-2018-neural-ordinary-differential-equations) — `optimization`, `normalizing-flows`, `auto-encoders`, `representation-learning` — 2026-06-26
 - [SAM 2: Segment Anything in Images and Videos](arxiv-2408-00714) — `instance-segmentation`, `object-tracking`, `visual-tracking`, `transformers`, `temporal-coherence` — 2026-06-30
 - [SAM 3: Segment Anything with Concepts](arxiv-2511-16719) — `open-vocabulary`, `instance-segmentation`, `object-detection`, `object-tracking`, `semantic-segmentation` — 2026-07-01
-- [Differentiable Volumetric Rendering: Learning Implicit 3D Representations without 3D Supervision](arxiv-1912-07372) — `3d-reconstruction`, `implicit-representations`, `neural-rendering`, `multi-view-stereo` — 2026-07-02
