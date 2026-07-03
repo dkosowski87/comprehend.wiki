@@ -25,3 +25,4 @@
 - [Neural Ordinary Differential Equations](neurips-2018-neural-ordinary-differential-equations) — `optimization`, `normalizing-flows`, `auto-encoders`, `representation-learning` — 2026-06-26
 - [SAM 2: Segment Anything in Images and Videos](arxiv-2408-00714) — `instance-segmentation`, `object-tracking`, `visual-tracking`, `transformers`, `temporal-coherence` — 2026-06-30
 - [SAM 3: Segment Anything with Concepts](arxiv-2511-16719) — `open-vocabulary`, `instance-segmentation`, `object-detection`, `object-tracking`, `semantic-segmentation` — 2026-07-01
+- [LW-DETR: A Transformer Replacement to YOLO for Real-Time Detection](arxiv-2406-03459) — `object-detection`, `transformers` — 2026-07-03
