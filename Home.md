@@ -27,3 +27,4 @@
 - [SAM 3: Segment Anything with Concepts](arxiv-2511-16719) — `open-vocabulary`, `instance-segmentation`, `object-detection`, `object-tracking`, `semantic-segmentation` — 2026-07-01
 - [LW-DETR: A Transformer Replacement to YOLO for Real-Time Detection](arxiv-2406-03459) — `object-detection`, `transformers` — 2026-07-03
 - [Simple Open-Vocabulary Object Detection with Vision Transformers](arxiv-2205-06230) — `object-detection`, `open-vocabulary`, `transformers`, `contrastive-learning`, `zero-shot` — 2026-07-04
+- [Cosmos 3: Omnimodal World Models for Physical AI](httpsresearchnvidiacomlabscosmos-labcosmos3technical-reportpdf) — `world-simulation`, `video-generation`, `robotics`, `flow-matching`, `transformers` — 2026-07-21
