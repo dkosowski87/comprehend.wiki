@@ -82,7 +82,8 @@ Where:
 - $\mathrm{AR}$ — autoregressive Reasoner stream
 - $\mathrm{DM}$ — diffusion Generator stream
 - $[\cdot;\cdot]$ — concatenation along the sequence dimension
-- $\mathbf{O}_{\mathrm{AR}},\mathbf{O}_{\mathrm{DM}}$ — attention outputs for the Reasoner and Generator towers
+- $\mathbf{O}_{\mathrm{AR}}$ — attention outputs for the Reasoner tower
+- $\mathbf{O}_{\mathrm{DM}}$ — attention outputs for the Generator tower
 
 <a id="4d"></a>
 
