@@ -52,8 +52,10 @@ Where:
 - $\mathbf{z}$ — action token in the shared transformer hidden space
 - $\widehat{\mathbf{x}}$ — decoded action prediction in the native domain space
 - $k$ — embodiment or action-domain identifier
-- $\mathbf{W}_{\mathrm{in}}^{(k)}\mathbf{b}_{\mathrm{in}}^{(k)}$ — domain-specific input projection parameters
-- $\mathbf{W}_{\mathrm{out}}^{(k)}\mathbf{b}_{\mathrm{out}}^{(k)}$ — domain-specific output projection parameters
+- $\mathbf{W}_{\mathrm{in}}^{(k)}$ — domain-specific input projection parameters
+- $\mathbf{b}_{\mathrm{in}}^{(k)}$ — domain-specific input projection parameters
+- $\mathbf{W}_{\mathrm{out}}^{(k)}$ — domain-specific output projection parameters
+- $\mathbf{b}_{\mathrm{out}}^{(k)}$ — domain-specific output projection parameters
 
 <a id="4b"></a>
 
