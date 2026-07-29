@@ -29,3 +29,4 @@
 - [Simple Open-Vocabulary Object Detection with Vision Transformers](arxiv-2205-06230) — `object-detection`, `open-vocabulary`, `transformers`, `contrastive-learning`, `zero-shot` — 2026-07-04
 - [Cosmos 3: Omnimodal World Models for Physical AI](httpsresearchnvidiacomlabscosmos-labcosmos3technical-reportpdf) — `world-simulation`, `video-generation`, `robotics`, `flow-matching`, `transformers` — 2026-07-21
 - [Unsupervised Learning of Visual Features by Contrasting Cluster Assignments](neurips-2020-unsupervised-learning-of-visual-features-by-contrasting-cluster-assignments) — `self-supervised-learning`, `contrastive-learning`, `representation-learning`, `optimization` — 2026-07-28
+- [FoundationStereo: Zero-Shot Stereo Matching](arxiv-2501-09898) — `stereo-matching`, `depth-estimation`, `zero-shot`, `synthetic-data`, `transformers` — 2026-07-29
