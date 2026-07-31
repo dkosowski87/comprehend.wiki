@@ -31,3 +31,4 @@
 - [Unsupervised Learning of Visual Features by Contrasting Cluster Assignments](neurips-2020-unsupervised-learning-of-visual-features-by-contrasting-cluster-assignments) — `self-supervised-learning`, `contrastive-learning`, `representation-learning`, `optimization` — 2026-07-28
 - [FoundationStereo: Zero-Shot Stereo Matching](arxiv-2501-09898) — `stereo-matching`, `depth-estimation`, `zero-shot`, `synthetic-data`, `transformers` — 2026-07-29
 - [Depth Anything: Unleashing the Power of Large-Scale Unlabeled Data](arxiv-2401-10891) — `depth-estimation`, `representation-learning`, `robustness`, `zero-shot`, `transformers` — 2026-07-30
+- [Depth Anything V2](arxiv-2406-09414) — `depth-estimation`, `distillation`, `synthetic-data`, `domain-adaptation` — 2026-07-31
