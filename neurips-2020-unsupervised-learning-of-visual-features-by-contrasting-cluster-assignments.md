@@ -60,12 +60,12 @@ $$
 \mathrm{Tr}(\mathbf{Q}^{\mathrm{T}}\mathbf{C}^{\mathrm{T}}\mathbf{Z})
 +\varepsilon H(\mathbf{Q}),\\
 \mathcal{Q}
-&=\left\{
+&=\{
 \mathbf{Q}\in\mathbb{R}_{+}^{K\times B}
-\;\middle|\;
+\;\mid\;
 \mathbf{Q}\mathbf{1}_B=\frac{1}{K}\mathbf{1}_K,\;
 \mathbf{Q}^{\mathrm{T}}\mathbf{1}_K=\frac{1}{B}\mathbf{1}_B
-\right\},\\
+\},\\
 H(\mathbf{Q})
 &=-\sum_{k=1}^{K}\sum_{b=1}^{B}Q_{kb}\log Q_{kb}.
 \end{aligned}
