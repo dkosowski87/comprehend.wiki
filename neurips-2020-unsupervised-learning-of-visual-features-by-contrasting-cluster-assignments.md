@@ -56,7 +56,7 @@ Where:
 $$
 \begin{aligned}
 \mathbf{Q}^{\ast}
-&=\underset{\mathbf{Q}\in\mathcal{Q}}{\mathrm{arg\,max}}\;
+&=\underset{\mathbf{Q}\in\mathcal{Q}}{\mathrm{arg max}}\;
 \mathrm{Tr}(\mathbf{Q}^{\mathrm{T}}\mathbf{C}^{\mathrm{T}}\mathbf{Z})
 +\varepsilon H(\mathbf{Q}),\\
 \mathcal{Q}
