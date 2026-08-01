@@ -54,7 +54,21 @@ Where:
 **4c** balanced online assignment:
 
 $$
-\begin{aligned}\mathbf{Q}^{\ast}&amp;=\underset{\mathbf{Q}\in\mathcal{Q}}{\mathrm{arg,max}};\mathrm{Tr}(\mathbf{Q}^{\mathrm{T}}\mathbf{C}^{\mathrm{T}}\mathbf{Z})+\varepsilon H(\mathbf{Q}),\ \mathcal{Q}&amp;=\left{\mathbf{Q}\in\mathbb{R}_{+}^{K\times B};\middle|;\mathbf{Q}\mathbf{1}_B=\frac{1}{K}\mathbf{1}_K,;\mathbf{Q}^{\mathrm{T}}\mathbf{1}_K=\frac{1}{B}\mathbf{1}_B\right},\ H(\mathbf{Q})&amp;=-\sum_{k=1}^{K}\sum_{b=1}^{B}Q_{kb}\log Q_{kb}.\end{aligned}
+\begin{aligned}
+\mathbf{Q}^{\ast}
+&=\underset{\mathbf{Q}\in\mathcal{Q}}{\mathrm{arg\,max}}\;
+\mathrm{Tr}(\mathbf{Q}^{\mathrm{T}}\mathbf{C}^{\mathrm{T}}\mathbf{Z})
++\varepsilon H(\mathbf{Q}),\\
+\mathcal{Q}
+&=\left\{
+\mathbf{Q}\in\mathbb{R}_{+}^{K\times B}
+\;\middle|\;
+\mathbf{Q}\mathbf{1}_B=\frac{1}{K}\mathbf{1}_K,\;
+\mathbf{Q}^{\mathrm{T}}\mathbf{1}_K=\frac{1}{B}\mathbf{1}_B
+\right\},\\
+H(\mathbf{Q})
+&=-\sum_{k=1}^{K}\sum_{b=1}^{B}Q_{kb}\log Q_{kb}.
+\end{aligned}
 $$
 
 Where:
