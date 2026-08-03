@@ -32,3 +32,4 @@
 - [FoundationStereo: Zero-Shot Stereo Matching](arxiv-2501-09898) — `stereo-matching`, `depth-estimation`, `zero-shot`, `synthetic-data`, `transformers` — 2026-07-29
 - [Depth Anything: Unleashing the Power of Large-Scale Unlabeled Data](arxiv-2401-10891) — `depth-estimation`, `representation-learning`, `robustness`, `zero-shot`, `transformers` — 2026-07-30
 - [Depth Anything V2](arxiv-2406-09414) — `depth-estimation`, `distillation`, `synthetic-data`, `domain-adaptation` — 2026-07-31
+- [ConvNeXt V2: Co-designing and Scaling ConvNets with Masked Autoencoders](convnext-v2-cvpr-2023) — `auto-encoders`, `masked-image-modeling`, `self-supervised-learning`, `representation-learning` — 2026-08-03
