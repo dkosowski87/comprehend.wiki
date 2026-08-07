@@ -34,3 +34,4 @@
 - [Depth Anything V2](arxiv-2406-09414) — `depth-estimation`, `distillation`, `synthetic-data`, `domain-adaptation` — 2026-07-31
 - [ConvNeXt V2: Co-designing and Scaling ConvNets with Masked Autoencoders](convnext-v2-cvpr-2023) — `auto-encoders`, `masked-image-modeling`, `self-supervised-learning`, `representation-learning` — 2026-08-03
 - [Momentum Contrast for Unsupervised Visual Representation Learning](momentum-contrast-cvpr-2020) — `contrastive-learning`, `self-supervised-learning`, `representation-learning` — 2026-08-06
+- [Stochastic Backpropagation and Approximate Inference in Deep Generative Models](arvix-1401-4082) — `auto-encoders`, `optimization`, `representation-learning` — 2026-08-07
