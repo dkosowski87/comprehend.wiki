@@ -35,3 +35,4 @@
 - [ConvNeXt V2: Co-designing and Scaling ConvNets with Masked Autoencoders](convnext-v2-cvpr-2023) — `auto-encoders`, `masked-image-modeling`, `self-supervised-learning`, `representation-learning` — 2026-08-03
 - [Momentum Contrast for Unsupervised Visual Representation Learning](momentum-contrast-cvpr-2020) — `contrastive-learning`, `self-supervised-learning`, `representation-learning` — 2026-08-06
 - [Stochastic Backpropagation and Approximate Inference in Deep Generative Models](arvix-1401-4082) — `auto-encoders`, `optimization`, `representation-learning` — 2026-08-07
+- [Fluid Simulation on Neural Flow Maps](arxiv-2312-14635) — `flow-maps`, `implicit-representations`, `world-simulation` — 2026-08-10
